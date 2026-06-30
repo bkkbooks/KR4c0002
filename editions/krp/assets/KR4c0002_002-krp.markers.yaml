@@ -1,0 +1,1297 @@
+canonical_identifier: bkk:krp/KR4c0002/krp/v1/markers/2
+seq: 2
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4c0002_SBCK_002-1a01}
+  - {type: indent, offset: 0, content: 　　　　, id: KR4c0002_krp_002-bkkind1}
+  - {type: variant, offset: 0, length: 171, content: 豐干禪師録道者豐干未窮根裔古老見之居于天台山國清寺翦髮齊眉毳裘擁質緇素問鞠乃云隨時貌悴昂藏恢端七尺唯攻舂米供僧夜則扃房吟詠自樂郡縣諳知咸謂風僧或發一言異於常流忽爾一日騎虎松徑來入國清巡廊唱道衆皆驚訝怕懼惶然並欽其德昔京輦與胤救疾到任丹丘跡無追訪賢人隱遯示化東甌唯於房中壁上書曰余自來天台凡經幾萬迴一身如雲水悠悠任去來逍遥絶無閙忘機隆佛道丗途歧, WYG: 世間岐}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR4c0002_SBCK_002-1a02}
+  - {type: 'kr:newline', offset: 23, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl3}
+  - {type: line-break, offset: 23, content: '', id: KR4c0002_SBCK_002-1a03}
+  - {type: 'kr:newline', offset: 41, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl4}
+  - {type: line-break, offset: 41, content: '', id: KR4c0002_SBCK_002-1a04}
+  - {type: 'kr:newline', offset: 59, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl5}
+  - {type: line-break, offset: 59, content: '', id: KR4c0002_SBCK_002-1a05}
+  - {type: 'kr:newline', offset: 77, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl6}
+  - {type: line-break, offset: 77, content: '', id: KR4c0002_SBCK_002-1a06}
+  - {type: variant, offset: 83, length: 1, content: 騎, SBCK: 􅀐}
+  - {type: 'kr:newline', offset: 95, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl7}
+  - {type: line-break, offset: 95, content: '', id: KR4c0002_SBCK_002-1a07}
+  - {type: 'kr:newline', offset: 113, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl8}
+  - {type: line-break, offset: 113, content: '', id: KR4c0002_SBCK_002-1a08}
+  - {type: 'kr:newline', offset: 131, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl9}
+  - {type: line-break, offset: 131, content: '', id: KR4c0002_SBCK_002-1a09}
+  - {type: 'kr:newline', offset: 138, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl10}
+  - {type: line-break, offset: 138, content: '', id: KR4c0002_SBCK_002-1a10}
+  - {type: indent, offset: 138, content: 　, id: KR4c0002_krp_002-bkkind2}
+  - {type: indent, offset: 143, content: 　, id: KR4c0002_krp_002-bkkind3}
+  - {type: 'kr:newline', offset: 153, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl11}
+  - {type: line-break, offset: 153, content: '', id: KR4c0002_SBCK_002-1a11}
+  - {type: indent, offset: 153, content: 　, id: KR4c0002_krp_002-bkkind4}
+  - {type: indent, offset: 158, content: 　, id: KR4c0002_krp_002-bkkind5}
+  - {type: indent, offset: 163, content: 　, id: KR4c0002_krp_002-bkkind6}
+  - {type: 'kr:newline', offset: 168, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl12}
+  - {type: page-break, offset: 168, content: '', id: KR4c0002_SBCK_002-1b}
+  - {type: 'kr:newline', offset: 168, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl13}
+  - {type: line-break, offset: 168, content: '', id: KR4c0002_SBCK_002-1b01}
+  - {type: indent, offset: 173, content: 　, id: KR4c0002_krp_002-bkkind7}
+  - {type: indent, offset: 178, content: 　, id: KR4c0002_krp_002-bkkind8}
+  - {type: variant, offset: 180, length: 1, content: 沈, WYG: 沉}
+  - {type: 'kr:newline', offset: 183, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl14}
+  - {type: line-break, offset: 183, content: '', id: KR4c0002_SBCK_002-1b02}
+  - {type: indent, offset: 188, content: 　, id: KR4c0002_krp_002-bkkind9}
+  - {type: indent, offset: 193, content: 　, id: KR4c0002_krp_002-bkkind10}
+  - {type: variant, offset: 195, length: 1, content: 𬒳, SBCK: 􅀍}
+  - {type: variant, offset: 195, length: 1, content: 𬒳, WYG: 被}
+  - {type: 'kr:newline', offset: 198, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl15}
+  - {type: line-break, offset: 198, content: '', id: KR4c0002_SBCK_002-1b03}
+  - {type: indent, offset: 203, content: 　, id: KR4c0002_krp_002-bkkind11}
+  - {type: indent, offset: 208, content: 　, id: KR4c0002_krp_002-bkkind12}
+  - {type: 'kr:newline', offset: 213, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl16}
+  - {type: line-break, offset: 213, content: '', id: KR4c0002_SBCK_002-1b04}
+  - {type: variant, offset: 215, length: 1, content: 罕, WYG: 常}
+  - {type: variant, offset: 216, length: 1, content: 期, WYG: 往}
+  - {type: indent, offset: 218, content: 　, id: KR4c0002_krp_002-bkkind13}
+  - {type: indent, offset: 223, content: 　, id: KR4c0002_krp_002-bkkind14}
+  - {type: variant, offset: 224, length: 1, content: 虚, WYG: 虛}
+  - {type: 'kr:newline', offset: 228, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl17}
+  - {type: line-break, offset: 228, content: '', id: KR4c0002_SBCK_002-1b05}
+  - {type: 'kr:newline', offset: 238, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl18}
+  - {type: line-break, offset: 238, content: '', id: KR4c0002_SBCK_002-1b06}
+  - {type: 'kr:newline', offset: 256, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl19}
+  - {type: line-break, offset: 256, content: '', id: KR4c0002_SBCK_002-1b07}
+  - {type: 'kr:newline', offset: 258, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl20}
+  - {type: line-break, offset: 258, content: '', id: KR4c0002_SBCK_002-1b08}
+  - {type: indent, offset: 258, content: 　　　　, id: KR4c0002_krp_002-bkkind15}
+  - {type: page-break, offset: 258, content: '', id: KR4c0002_WYG_002-1b, image: WYG1065/WYG1065-0056d.png}
+  - {type: variant, offset: 260, length: 716, content: 録豐干禪師寒山拾得者在唐太宗貞觀秊中相次垂跡於國清寺拾得者豐干禪師因遊松徑徐歩於赤城道路側偶而聞啼乃㝷其由見一子可年十歳𥘉謂彼村牧牛之子委問逗遛云我無舎無姓遂引至寺付庫院候人來認數旬之間絶其親鞠乃令事知庫僧靈熠經于三祀頗㑹人言令知食堂香燈供養忽於一日與像對坐佛盤同餐復于聖僧前云小果之位喃喃呵俚而言傷哉熠謂老宿等此子心風無令下供養乃令厨内洗濾器物毎澄食滓而以筒盛寒山子來負之而去或發一言我有一珠埋在隂中無人別者衆謂癡子寺内山王僧常參奉及下供養香燈等務食物多𬒳烏所耗忽一夜僧衆同夢見山王云拾得打我瞋云汝是神道守護伽藍更受沙門參奉供養旣有靈驗何以食𬒳烏殘今後不要僧參奉供養至旦僧衆上堂各說所夢皆無一差靈熠亦然喧喧未止熠下供養忽見山王身上而有杖痕所損熠乃報衆衆皆奔看各云夜夢斯事乃知拾得不是凡間之子一寺紛紜具狀申州報縣符下賢士遯跡菩薩化身冝令號爲拾得賢士自此後常使淨人直香火供養又於莊頭牧牛歌詠叫天又因半月布薩衆僧說戒法事合時拾得驅牛至堂前倚門而立撫掌微笑曰悠悠哉聚頭作相這箇如何老宿律德怒而呵云下人風狂破於說戒拾得笑而言曰無瞋即是戒心淨即出家我性與汝合一切法無差尊宿出堂打趂拾得令驅牛出去拾得言我不放牛也此羣牛皆是前生大德知事人咸有法號喚者皆認時拾得一一喚牛云前生律師弘靖出時一白牛作聲而過又喚前生典座光超出時一黒牛作聲而過又喚直歳靖本出時一牯牛作聲而出又喚云前生知事法忠出時一牯牛作聲而出乃獨牽謂牛曰前生不持戒人靣而畜心汝今招此咎怨恨於何人佛力雖然大汝辜於佛恩大衆驚訝忙然因兹又報州縣使令入州不赴召命盡代人仰因此顯現寺衆徬徨咸歎菩薩來於人丗聊纂實録貴不墜爾兼於土地堂壁上書語數聮貴示後人乃集語曰東洋海水清水清復見底靈源涌法泉斫水無刀痕, WYG: 詩}
+  - {type: 'kr:newline', offset: 261, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl21}
+  - {type: line-break, offset: 261, content: '', id: KR4c0002_SBCK_002-1b09}
+  - {type: 'kr:newline', offset: 279, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl22}
+  - {type: line-break, offset: 279, content: '', id: KR4c0002_SBCK_002-1b10}
+  - {type: 'kr:newline', offset: 297, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl23}
+  - {type: line-break, offset: 297, content: '', id: KR4c0002_SBCK_002-1b11}
+  - {type: 'kr:newline', offset: 315, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl24}
+  - {type: page-break, offset: 315, content: '', id: KR4c0002_SBCK_002-2a}
+  - {type: 'kr:newline', offset: 315, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl25}
+  - {type: line-break, offset: 315, content: '', id: KR4c0002_SBCK_002-2a01}
+  - {type: variant, offset: 320, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: 'kr:newline', offset: 333, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl26}
+  - {type: line-break, offset: 333, content: '', id: KR4c0002_SBCK_002-2a02}
+  - {type: 'kr:newline', offset: 351, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl27}
+  - {type: line-break, offset: 351, content: '', id: KR4c0002_SBCK_002-2a03}
+  - {type: 'kr:newline', offset: 369, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl28}
+  - {type: line-break, offset: 369, content: '', id: KR4c0002_SBCK_002-2a04}
+  - {type: 'kr:newline', offset: 387, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl29}
+  - {type: line-break, offset: 387, content: '', id: KR4c0002_SBCK_002-2a05}
+  - {type: 'kr:newline', offset: 405, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl30}
+  - {type: line-break, offset: 405, content: '', id: KR4c0002_SBCK_002-2a06}
+  - {type: 'kr:newline', offset: 423, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl31}
+  - {type: line-break, offset: 423, content: '', id: KR4c0002_SBCK_002-2a07}
+  - {type: 'kr:newline', offset: 441, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl32}
+  - {type: line-break, offset: 441, content: '', id: KR4c0002_SBCK_002-2a08}
+  - {type: 'kr:newline', offset: 459, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl33}
+  - {type: line-break, offset: 459, content: '', id: KR4c0002_SBCK_002-2a09}
+  - {type: 'kr:newline', offset: 477, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl34}
+  - {type: line-break, offset: 477, content: '', id: KR4c0002_SBCK_002-2a10}
+  - {type: variant, offset: 488, length: 1, content: 𬒳, SBCK: 􅀍}
+  - {type: 'kr:newline', offset: 495, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl35}
+  - {type: line-break, offset: 495, content: '', id: KR4c0002_SBCK_002-2a11}
+  - {type: 'kr:newline', offset: 513, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl36}
+  - {type: page-break, offset: 513, content: '', id: KR4c0002_SBCK_002-2b}
+  - {type: 'kr:newline', offset: 513, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl37}
+  - {type: line-break, offset: 513, content: '', id: KR4c0002_SBCK_002-2b01}
+  - {type: 'kr:newline', offset: 531, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl38}
+  - {type: line-break, offset: 531, content: '', id: KR4c0002_SBCK_002-2b02}
+  - {type: variant, offset: 532, length: 1, content: 𬒳, SBCK: 􅀍}
+  - {type: 'kr:newline', offset: 549, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl39}
+  - {type: line-break, offset: 549, content: '', id: KR4c0002_SBCK_002-2b03}
+  - {type: variant, offset: 551, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 567, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl40}
+  - {type: line-break, offset: 567, content: '', id: KR4c0002_SBCK_002-2b04}
+  - {type: 'kr:newline', offset: 585, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl41}
+  - {type: line-break, offset: 585, content: '', id: KR4c0002_SBCK_002-2b05}
+  - {type: 'kr:newline', offset: 603, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl42}
+  - {type: line-break, offset: 603, content: '', id: KR4c0002_SBCK_002-2b06}
+  - {type: 'kr:newline', offset: 621, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl43}
+  - {type: line-break, offset: 621, content: '', id: KR4c0002_SBCK_002-2b07}
+  - {type: punctuation, offset: 634, content: (, id: KR4c0002_krp_002-bkkpn1}
+  - {type: punctuation, offset: 639, content: /, id: KR4c0002_krp_002-bkkpn2}
+  - {type: punctuation, offset: 644, content: ), id: KR4c0002_krp_002-bkkpn3}
+  - {type: 'kr:newline', offset: 644, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl44}
+  - {type: line-break, offset: 644, content: '', id: KR4c0002_SBCK_002-2b08}
+  - {type: punctuation, offset: 644, content: (, id: KR4c0002_krp_002-bkkpn4}
+  - {type: punctuation, offset: 645, content: /, id: KR4c0002_krp_002-bkkpn5}
+  - {type: punctuation, offset: 646, content: ), id: KR4c0002_krp_002-bkkpn6}
+  - {type: 'kr:newline', offset: 663, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl45}
+  - {type: line-break, offset: 663, content: '', id: KR4c0002_SBCK_002-2b09}
+  - {type: variant, offset: 664, length: 1, content: 說, SBCK: 􅀃}
+  - {type: variant, offset: 677, length: 1, content: 倚, SBCK: 􅀝}
+  - {type: 'kr:newline', offset: 681, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl46}
+  - {type: line-break, offset: 681, content: '', id: KR4c0002_SBCK_002-2b10}
+  - {type: variant, offset: 684, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 699, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl47}
+  - {type: line-break, offset: 699, content: '', id: KR4c0002_SBCK_002-2b11}
+  - {type: variant, offset: 711, length: 1, content: 說, SBCK: 􅀃}
+  - {type: variant, offset: 715, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 717, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl48}
+  - {type: page-break, offset: 717, content: '', id: KR4c0002_SBCK_002-3a}
+  - {type: 'kr:newline', offset: 717, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl49}
+  - {type: line-break, offset: 717, content: '', id: KR4c0002_SBCK_002-3a01}
+  - {type: 'kr:newline', offset: 735, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl50}
+  - {type: line-break, offset: 735, content: '', id: KR4c0002_SBCK_002-3a02}
+  - {type: 'kr:newline', offset: 753, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl51}
+  - {type: line-break, offset: 753, content: '', id: KR4c0002_SBCK_002-3a03}
+  - {type: 'kr:newline', offset: 771, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl52}
+  - {type: line-break, offset: 771, content: '', id: KR4c0002_SBCK_002-3a04}
+  - {type: 'kr:newline', offset: 789, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl53}
+  - {type: line-break, offset: 789, content: '', id: KR4c0002_SBCK_002-3a05}
+  - {type: 'kr:newline', offset: 807, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl54}
+  - {type: line-break, offset: 807, content: '', id: KR4c0002_SBCK_002-3a06}
+  - {type: 'kr:newline', offset: 825, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl55}
+  - {type: line-break, offset: 825, content: '', id: KR4c0002_SBCK_002-3a07}
+  - {type: 'kr:newline', offset: 843, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl56}
+  - {type: line-break, offset: 843, content: '', id: KR4c0002_SBCK_002-3a08}
+  - {type: 'kr:newline', offset: 861, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl57}
+  - {type: line-break, offset: 861, content: '', id: KR4c0002_SBCK_002-3a09}
+  - {type: 'kr:newline', offset: 879, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl58}
+  - {type: line-break, offset: 879, content: '', id: KR4c0002_SBCK_002-3a10}
+  - {type: 'kr:newline', offset: 897, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl59}
+  - {type: line-break, offset: 897, content: '', id: KR4c0002_SBCK_002-3a11}
+  - {type: 'kr:newline', offset: 915, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl60}
+  - {type: page-break, offset: 915, content: '', id: KR4c0002_SBCK_002-3b}
+  - {type: 'kr:newline', offset: 915, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl61}
+  - {type: line-break, offset: 915, content: '', id: KR4c0002_SBCK_002-3b01}
+  - {type: 'kr:newline', offset: 933, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl62}
+  - {type: line-break, offset: 933, content: '', id: KR4c0002_SBCK_002-3b02}
+  - {type: 'kr:newline', offset: 951, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl63}
+  - {type: line-break, offset: 951, content: '', id: KR4c0002_SBCK_002-3b03}
+  - {type: 'kr:newline', offset: 956, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl64}
+  - {type: line-break, offset: 956, content: '', id: KR4c0002_SBCK_002-3b04}
+  - {type: indent, offset: 956, content: 　, id: KR4c0002_krp_002-bkkind16}
+  - {type: indent, offset: 961, content: 　, id: KR4c0002_krp_002-bkkind17}
+  - {type: indent, offset: 966, content: 　, id: KR4c0002_krp_002-bkkind18}
+  - {type: 'kr:newline', offset: 971, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl65}
+  - {type: line-break, offset: 971, content: '', id: KR4c0002_SBCK_002-3b05}
+  - {type: indent, offset: 971, content: 　, id: KR4c0002_krp_002-bkkind19}
+  - {type: indent, offset: 976, content: 　, id: KR4c0002_krp_002-bkkind20}
+  - {type: variant, offset: 979, length: 1, content: 嚚, WYG: 鈍}
+  - {type: variant, offset: 980, length: 1, content: 士, WYG: 人}
+  - {type: indent, offset: 981, content: 　, id: KR4c0002_krp_002-bkkind21}
+  - {type: variant, offset: 983, length: 1, content: 柱, WYG: 拄}
+  - {type: 'kr:newline', offset: 986, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl66}
+  - {type: line-break, offset: 986, content: '', id: KR4c0002_SBCK_002-3b06}
+  - {type: indent, offset: 986, content: 　, id: KR4c0002_krp_002-bkkind22}
+  - {type: variant, offset: 986, length: 1, content: 寸, WYG: 蟻}
+  - {type: variant, offset: 987, length: 1, content: 樵, WYG: 子}
+  - {type: variant, offset: 988, length: 1, content: 煑, WYG: 齧}
+  - {type: variant, offset: 990, length: 3, content: 海甲抺, WYG: 樹焉知氣力㣲學咬兩莖菜言與祖師齊火急求懴悔從今輙莫迷我見出家人總愛喫酒肉此合上天堂却沉歸地獄念得兩巻經欺他市􅆵俗豈知􅆵俗人}
+  - {type: indent, offset: 991, content: 　, id: KR4c0002_krp_002-bkkind23}
+  - {type: variant, offset: 994, length: 43, content: 地石烝砂豈成飯磨甎將作鏡說食終不飽直須著力行恢恢大丈夫堂堂六尺士枉死埋冡間可惜孤標物不, WYG: 有根性熟屢}
+  - {type: indent, offset: 996, content: 　, id: KR4c0002_krp_002-bkkind24}
+  - {type: 'kr:newline', offset: 1001, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl67}
+  - {type: line-break, offset: 1001, content: '', id: KR4c0002_SBCK_002-3b07}
+  - {type: indent, offset: 1001, content: 　, id: KR4c0002_krp_002-bkkind25}
+  - {type: indent, offset: 1006, content: 　, id: KR4c0002_krp_002-bkkind26}
+  - {type: variant, offset: 1006, length: 1, content: 說, SBCK: 􅀃}
+  - {type: indent, offset: 1011, content: 　, id: KR4c0002_krp_002-bkkind27}
+  - {type: 'kr:newline', offset: 1016, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl68}
+  - {type: line-break, offset: 1016, content: '', id: KR4c0002_SBCK_002-3b08}
+  - {type: indent, offset: 1016, content: 　, id: KR4c0002_krp_002-bkkind28}
+  - {type: indent, offset: 1021, content: 　, id: KR4c0002_krp_002-bkkind29}
+  - {type: indent, offset: 1026, content: 　, id: KR4c0002_krp_002-bkkind30}
+  - {type: 'kr:newline', offset: 1031, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl69}
+  - {type: line-break, offset: 1031, content: '', id: KR4c0002_SBCK_002-3b09}
+  - {type: indent, offset: 1031, content: 　, id: KR4c0002_krp_002-bkkind31}
+  - {type: variant, offset: 1033, length: 1, content: 孤, SBCK: 􅀌}
+  - {type: indent, offset: 1036, content: 　, id: KR4c0002_krp_002-bkkind32}
+  - {type: variant, offset: 1038, length: 1, content: 日, WYG: 月}
+  - {type: indent, offset: 1041, content: 　, id: KR4c0002_krp_002-bkkind33}
+  - {type: variant, offset: 1042, length: 1, content: 耀, WYG: 燭}
+  - {type: variant, offset: 1043, length: 1, content: 於, WYG: 四}
+  - {type: 'kr:newline', offset: 1046, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl70}
+  - {type: line-break, offset: 1046, content: '', id: KR4c0002_SBCK_002-3b10}
+  - {type: indent, offset: 1046, content: 　, id: KR4c0002_krp_002-bkkind34}
+  - {type: variant, offset: 1046, length: 1, content: 太, WYG: 圓輝掛大虛瑩浄能瀟灑人道有虧盈我見無衰謝狀似摩尼珠光明無晝夜我勸出家軰須知教法深專心求出離輙莫染貪媱大有俗中士知非不受金故知君子志任運聽浮沉少年學書劍叱馭到京州聞伐匈奴盡娑婆無處逰歸來翠巖下席草枕}
+  - {type: page-break, offset: 1046, content: '', id: KR4c0002_WYG_002-2a, image: WYG1065/WYG1065-0057a.png}
+  - {type: variant, offset: 1048, length: 1, content: 廓, WYG: 流壯士志朱紱獼猴騎土牛無事常快活唯有隱居人林花長似錦四季色常新或向巖閒坐旋瞻丹桂輪雖然身暢逸猶念世間人迢迢山徑峻萬仭險厄危石橋莓苔緑時見片雲飛瀑布懸如練月影}
+  - {type: variant, offset: 1050, length: 2, content: 洞明, WYG: 潭輝更登華頂上猶待孤鶴期松}
+  - {type: indent, offset: 1051, content: 　, id: KR4c0002_krp_002-bkkind35}
+  - {type: variant, offset: 1053, length: 0, content: '', WYG: 冷颼颼片片雲霞起匼匝幾重山縱目千萬里谿潭水澄澄徹底鏡相似}
+  - {type: page-break, offset: 1053, content: '', id: KR4c0002_WYG_002-2b, image: WYG1065/WYG1065-0057b.png}
+  - {type: variant, offset: 1054, length: 1, content: 然, WYG: ''}
+  - {type: indent, offset: 1056, content: 　, id: KR4c0002_krp_002-bkkind36}
+  - {type: variant, offset: 1056, length: 0, content: '', WYG: 靈臺物七寳莫能比水浸泥彈丸思量無道理浮泡夢幻身百年能幾幾不解細思惟將言長不死誅剥壘千金留將與妻子}
+  - {type: variant, offset: 1057, length: 1, content: 本, WYG: ''}
+  - {type: 'kr:newline', offset: 1061, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl71}
+  - {type: line-break, offset: 1061, content: '', id: KR4c0002_SBCK_002-3b11}
+  - {type: variant, offset: 1061, length: 0, content: '', WYG: 所}
+  - {type: variant, offset: 1062, length: 1, content: 泊, WYG: 礴}
+  - {type: variant, offset: 1064, length: 1, content: 爲, WYG: 為}
+  - {type: indent, offset: 1066, content: 　, id: KR4c0002_krp_002-bkkind37}
+  - {type: variant, offset: 1067, length: 1, content: 陟, WYG: 涉}
+  - {type: variant, offset: 1068, length: 1, content: 涅, SBCK: 􅄺}
+  - {type: variant, offset: 1068, length: 1, content: 涅, WYG: 􅄺}
+  - {type: variant, offset: 1069, length: 1, content: 槃, WYG: 盤}
+  - {type: indent, offset: 1071, content: 　, id: KR4c0002_krp_002-bkkind38}
+  - {type: variant, offset: 1071, length: 1, content: 徐, WYG: 或}
+  - {type: variant, offset: 1072, length: 1, content: 歩, WYG: 翫}
+  - {type: variant, offset: 1075, length: 1, content: 裏, WYG: 寺尋常只是閒言不干名利東海變桑田我心誰管你}
+  - {type: 'kr:newline', offset: 1076, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl72}
+  - {type: page-break, offset: 1076, content: '', id: KR4c0002_SBCK_002-4a}
+  - {type: 'kr:newline', offset: 1076, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl73}
+  - {type: line-break, offset: 1076, content: '', id: KR4c0002_SBCK_002-4a01}
+  - {type: indent, offset: 1076, content: 　, id: KR4c0002_krp_002-bkkind39}
+  - {type: indent, offset: 1081, content: 　, id: KR4c0002_krp_002-bkkind40}
+  - {type: variant, offset: 1084, length: 11, content: 摩尼莫耶未足刄智劒斬六, WYG: 慧劍先破無明}
+  - {type: indent, offset: 1086, content: 　, id: KR4c0002_krp_002-bkkind41}
+  - {type: 'kr:newline', offset: 1091, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl74}
+  - {type: line-break, offset: 1091, content: '', id: KR4c0002_SBCK_002-4a02}
+  - {type: indent, offset: 1091, content: 　, id: KR4c0002_krp_002-bkkind42}
+  - {type: indent, offset: 1096, content: 　, id: KR4c0002_krp_002-bkkind43}
+  - {type: variant, offset: 1096, length: 0, content: '', WYG: 神珠吐光燄傷嗟愚癡人貪愛那生厭一堕三途間始覺前程險}
+  - {type: variant, offset: 1099, length: 1, content: 清, WYG: 泠}
+  - {type: indent, offset: 1101, content: 　, id: KR4c0002_krp_002-bkkind44}
+  - {type: variant, offset: 1102, length: 1, content: 啄, WYG: 多}
+  - {type: variant, offset: 1103, length: 1, content: 澄, WYG: 人}
+  - {type: variant, offset: 1104, length: 1, content: 神, WYG: 易}
+  - {type: variant, offset: 1105, length: 1, content: 思, WYG: 醒}
+  - {type: 'kr:newline', offset: 1106, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl75}
+  - {type: line-break, offset: 1106, content: '', id: KR4c0002_SBCK_002-4a03}
+  - {type: indent, offset: 1106, content: 　, id: KR4c0002_krp_002-bkkind45}
+  - {type: variant, offset: 1107, length: 2, content: 閑來, WYG: 住}
+  - {type: indent, offset: 1111, content: 　, id: KR4c0002_krp_002-bkkind46}
+  - {type: variant, offset: 1111, length: 3, content: 㝷人人, WYG: 山凡愚那見形常逰深谷洞終}
+  - {type: page-break, offset: 1111, content: '', id: KR4c0002_WYG_002-3a, image: WYG1065/WYG1065-0057c.png}
+  - {type: variant, offset: 1115, length: 31, content: 至寒山同爲侣松風水月間何事最幽䆳唯有遯居人悠悠三界主古佛路棲棲, WYG: 逐時情}
+  - {type: indent, offset: 1116, content: 　, id: KR4c0002_krp_002-bkkind47}
+  - {type: 'kr:newline', offset: 1121, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl76}
+  - {type: line-break, offset: 1121, content: '', id: KR4c0002_SBCK_002-4a04}
+  - {type: indent, offset: 1121, content: 　, id: KR4c0002_krp_002-bkkind48}
+  - {type: indent, offset: 1126, content: 　, id: KR4c0002_krp_002-bkkind49}
+  - {type: indent, offset: 1131, content: 　, id: KR4c0002_krp_002-bkkind50}
+  - {type: 'kr:newline', offset: 1136, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl77}
+  - {type: line-break, offset: 1136, content: '', id: KR4c0002_SBCK_002-4a05}
+  - {type: indent, offset: 1136, content: 　, id: KR4c0002_krp_002-bkkind51}
+  - {type: indent, offset: 1141, content: 　, id: KR4c0002_krp_002-bkkind52}
+  - {type: indent, offset: 1146, content: 　, id: KR4c0002_krp_002-bkkind53}
+  - {type: variant, offset: 1147, length: 153, content: 人行至此今跡誰不蹋旋機滯凡累可畏生死輪輪之未曽息嗟彼六趣中茫茫諸迷子人懷天眞佛大寳心珠袐迷盲沈沈流汨没何時出拾得自閭丘太守拜後同寒山子把手走出寺跡隱後因國清僧登南峯采薪遇一僧似𣑽儀持錫入巖挑鎻子骨而去乃謂僧曰取拾得舎利僧遂白寺衆衆方委拾得在此巖入滅乃號爲拾得巖在寺東南隅登山二里餘地聊録如前貴示後人矣拾得詩, WYG: 愁亦無慮無辱也無榮}
+  - {type: 'kr:newline', offset: 1151, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl78}
+  - {type: line-break, offset: 1151, content: '', id: KR4c0002_SBCK_002-4a06}
+  - {type: indent, offset: 1151, content: 　, id: KR4c0002_krp_002-bkkind54}
+  - {type: indent, offset: 1156, content: 　, id: KR4c0002_krp_002-bkkind55}
+  - {type: indent, offset: 1161, content: 　, id: KR4c0002_krp_002-bkkind56}
+  - {type: 'kr:newline', offset: 1166, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl79}
+  - {type: line-break, offset: 1166, content: '', id: KR4c0002_SBCK_002-4a07}
+  - {type: indent, offset: 1166, content: 　, id: KR4c0002_krp_002-bkkind57}
+  - {type: indent, offset: 1171, content: 　, id: KR4c0002_krp_002-bkkind58}
+  - {type: indent, offset: 1176, content: 　, id: KR4c0002_krp_002-bkkind59}
+  - {type: 'kr:newline', offset: 1181, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl80}
+  - {type: line-break, offset: 1181, content: '', id: KR4c0002_SBCK_002-4a08}
+  - {type: indent, offset: 1181, content: 　, id: KR4c0002_krp_002-bkkind60}
+  - {type: indent, offset: 1186, content: 　, id: KR4c0002_krp_002-bkkind61}
+  - {type: indent, offset: 1191, content: 　, id: KR4c0002_krp_002-bkkind62}
+  - {type: 'kr:newline', offset: 1196, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl81}
+  - {type: line-break, offset: 1196, content: '', id: KR4c0002_SBCK_002-4a09}
+  - {type: indent, offset: 1196, content: 　, id: KR4c0002_krp_002-bkkind63}
+  - {type: 'kr:newline', offset: 1201, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl82}
+  - {type: line-break, offset: 1201, content: '', id: KR4c0002_SBCK_002-4a10}
+  - {type: 'kr:newline', offset: 1219, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl83}
+  - {type: line-break, offset: 1219, content: '', id: KR4c0002_SBCK_002-4a11}
+  - {type: variant, offset: 1235, length: 1, content: 𣑽, SBCK: 􅆊}
+  - {type: 'kr:newline', offset: 1237, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl84}
+  - {type: page-break, offset: 1237, content: '', id: KR4c0002_SBCK_002-4b}
+  - {type: 'kr:newline', offset: 1237, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl85}
+  - {type: line-break, offset: 1237, content: '', id: KR4c0002_SBCK_002-4b01}
+  - {type: 'kr:newline', offset: 1255, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl86}
+  - {type: line-break, offset: 1255, content: '', id: KR4c0002_SBCK_002-4b02}
+  - {type: 'kr:newline', offset: 1273, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl87}
+  - {type: line-break, offset: 1273, content: '', id: KR4c0002_SBCK_002-4b03}
+  - {type: 'kr:newline', offset: 1291, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl88}
+  - {type: line-break, offset: 1291, content: '', id: KR4c0002_SBCK_002-4b04}
+  - {type: 'kr:newline', offset: 1297, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl89}
+  - {type: page-break, offset: 1297, content: '', id: KR4c0002_SBCK_002-5a}
+  - {type: 'kr:newline', offset: 1297, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl90}
+  - {type: line-break, offset: 1297, content: '', id: KR4c0002_SBCK_002-5a01}
+  - {type: indent, offset: 1297, content: 　　　　, id: KR4c0002_krp_002-bkkind64}
+  - {type: 'kr:newline', offset: 1300, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl91}
+  - {type: line-break, offset: 1300, content: '', id: KR4c0002_SBCK_002-5a02}
+  - {type: variant, offset: 1306, length: 1, content: 爲, WYG: 為}
+  - {type: 'kr:newline', offset: 1318, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl92}
+  - {type: line-break, offset: 1318, content: '', id: KR4c0002_SBCK_002-5a03}
+  - {type: variant, offset: 1333, length: 1, content: 㝷, WYG: 尋}
+  - {type: 'kr:newline', offset: 1336, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl93}
+  - {type: line-break, offset: 1336, content: '', id: KR4c0002_SBCK_002-5a04}
+  - {type: variant, offset: 1338, length: 1, content: 姧, WYG: 姦}
+  - {type: 'kr:newline', offset: 1340, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl94}
+  - {type: line-break, offset: 1340, content: '', id: KR4c0002_SBCK_002-5a05}
+  - {type: variant, offset: 1340, length: 0, content: '', WYG: 養児與娶妻養女求媒娉重重皆是業更殺衆生命聚集㑹親情總來㸔盤飣目下雖稱心罪簿先注定得此分叚身可笑好形質靣貌似銀盤心中黑如漆烹猪又宰羊誇道甜如蜜死後受波叱遮莫稱寃屈佛哀三界子總是親男女恐沉黑暗坑示儀垂化度盡登無上道俱證菩提路教汝癡衆生慧心勤覺悟佛捨尊榮樂為愍諸癡子早願悟無生辦集無上事後來出家者多縁無業次不能得衣食頭鑽入於寺我詩也是詩有人喚作偈詩偈總一般讀時須仔細緩緩細披尋不得生容易依此學修行大有可笑事有偈有千萬卒急述應難若要相知者但入天台山巖中深處坐説理及談𤣥共我不相見對靣似千山世間億萬人靣孔不相似借問何因縁致令遣如此各執一般見互説非兼是但自修巳身不要言他巳寒山自寒山拾得自拾得凡愚豈見知豐干却相識見時不可見覔時何處覔借問有何縁向道無為力從來是拾得不是偶然稱别無親眷屬寒山是我兄兩人心相似誰能狥俗情若問年多少黄河幾度清若解捉老䑕不在五白猫若能悟理性那由錦繡包眞珠入席袋佛性止蓬茅一羣取相漢用意總無交運心常寛廣此則名為布輟巳惠於人方可名為施後來人不知焉能㑹此義未設一庸僧早擬望富貴獮猴尚教得人可不憤發前車既落坑後車須改轍若也不知此恐君惡合殺比來是夜乂變即成菩薩躑躅一羣羊沿山又入谷㸔人貪竹塞且遭豺狼逐元不出孳生便將充口膓從頭喚至尾􅀈􅀈無餘肉閒入天台洞訪人人不知寒山為伴侣松下噉靈芝毎談今古事}
+  - {type: page-break, offset: 1340, content: '', id: KR4c0002_WYG_002-3b, image: WYG1065/WYG1065-0057d.png}
+  - {type: page-break, offset: 1340, content: '', id: KR4c0002_WYG_002-4a, image: WYG1065/WYG1065-0058a.png}
+  - {type: page-break, offset: 1340, content: '', id: KR4c0002_WYG_002-4b, image: WYG1065/WYG1065-0058b.png}
+  - {type: variant, offset: 1342, length: 1, content: 丗, WYG: 世愚癡箇箇入地獄那得出頭時古佛路凄凄愚人到却迷只縁前業重所以不能知欲識無為理心中不掛絲生生勤苦學必定覩吾師各有天眞佛號之為寳王珠光日夜照𤣥妙卒難量肓人常兀兀那肯怕災殃唯貪婬泆業此軰實堪傷常飲三毒酒昏昏都不知將錢作夢事夢事成鐡圍以苦欲捨苦捨苦無出期應須早覺悟覺悟自歸依後來出家子論情入骨癡本來求解脱如何受驅馳終朝逰俗舍禮念作威儀博錢沽酒喫翻成客作児男女為婚嫁俗務是常儀自量其事力何用廣張施取債誇人我論情入骨癡殺他鷄犬命身死堕阿鼻世上一種人出性常多事終日傍行衢不離諸酒肆為他作保見替他説道理一朝有乖張過咎全歸你銀星釘秤衡緑絲作秤紐買人推向前賣人推向後不顧他人怨唯言我好手死去見閻王背後挿掃箒閉門私造罪凖擬免災殃被他惡部童抄得報閻王縱不入鑊湯亦須卧鐡牀不許顧人替自作自身當出家求出離哀念苦衆生助佛為揚化令教選路行何曾解救苦恣意亂縱橫一時同受溺俱落大深坑嗟見多知漢終日枉用心岐路逞嘍囉欺謾一切人唯作地獄滓不修來世因忽爾無常到定知亂紛紛世有多解人愚癡學閒文不憂當來果唯知造惡因見佛不解禮覩僧倍生嗔五逆十惡軰三毒以為鄰死定入地獄未有出頭辰出家要清閒清閒即為貴如何塵外人却入塵埃裏一向迷本心終朝役名利名利得到身形容已顦顇况復不遂者虛用平生志可憐無事人未能笑得汝可笑是林泉數里勿人烟雲從巖嶂起瀑布水潺潺猿啼暢道曲虎嘯出人間松風清颯颯鳥語聲關關獨步繞石澗孤陟上峰巒時坐盤陀石偃仰攀蘿沿遙望城隍處唯聞鬧喧喧嗟見世}
+  - {type: page-break, offset: 1342, content: '', id: KR4c0002_WYG_002-5a, image: WYG1065/WYG1065-0058c.png}
+  - {type: page-break, offset: 1342, content: '', id: KR4c0002_WYG_002-5b, image: WYG1065/WYG1065-0058d.png}
+  - {type: page-break, offset: 1342, content: '', id: KR4c0002_WYG_002-6a, image: WYG1065/WYG1065-0059a.png}
+  - {type: page-break, offset: 1342, content: '', id: KR4c0002_WYG_002-6b, image: WYG1065/WYG1065-0059b.png}
+  - {type: variant, offset: 1349, length: 1, content: 肉, SBCK: 􅁏}
+  - {type: 'kr:newline', offset: 1358, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl95}
+  - {type: line-break, offset: 1358, content: '', id: KR4c0002_SBCK_002-5a06}
+  - {type: 'kr:newline', offset: 1376, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl96}
+  - {type: line-break, offset: 1376, content: '', id: KR4c0002_SBCK_002-5a07}
+  - {type: 'kr:newline', offset: 1394, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl97}
+  - {type: line-break, offset: 1394, content: '', id: KR4c0002_SBCK_002-5a08}
+  - {type: variant, offset: 1400, length: 1, content: 鑪, WYG: 罏}
+  - {type: page-break, offset: 1403, content: '', id: KR4c0002_WYG_002-7a, image: WYG1065/WYG1065-0059c.png}
+  - {type: 'kr:newline', offset: 1412, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl98}
+  - {type: line-break, offset: 1412, content: '', id: KR4c0002_SBCK_002-5a09}
+  - {type: 'kr:newline', offset: 1420, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl99}
+  - {type: line-break, offset: 1420, content: '', id: KR4c0002_SBCK_002-5a10}
+  - {type: variant, offset: 1420, length: 220, content: 出家要清閑清閑即爲貴如何塵外人却入塵埃裏一向迷本心終朝役名利名利得到身形容巳顦顇況復不遂者虚用平生志可憐無事人未能笑得尓養兒與取妻養女求媒娉重重皆是業更殺衆生命聚集㑹親情揔來看盤釘目下雖稱心罪簿先注定得此分叚身可笑好形質靣貌似銀盤心中黒如漆烹猪又宰羊誇道甜如蜜死後受波吒更莫稱冤屈佛哀三界子揔是親男女恐沈黒暗阬示儀垂化度盡登無上道俱證菩提路教汝癡衆生慧心勤覺悟佛捨尊榮樂爲愍諸癡子早願悟無生辦集無上事後來出家者多縁無業次不能得衣食頭鑚入於寺, WYG: ''}
+  - {type: 'kr:newline', offset: 1438, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl100}
+  - {type: line-break, offset: 1438, content: '', id: KR4c0002_SBCK_002-5a11}
+  - {type: 'kr:newline', offset: 1456, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl101}
+  - {type: page-break, offset: 1456, content: '', id: KR4c0002_SBCK_002-5b}
+  - {type: 'kr:newline', offset: 1456, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl102}
+  - {type: line-break, offset: 1456, content: '', id: KR4c0002_SBCK_002-5b01}
+  - {type: 'kr:newline', offset: 1474, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl103}
+  - {type: line-break, offset: 1474, content: '', id: KR4c0002_SBCK_002-5b02}
+  - {type: variant, offset: 1477, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 1480, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl104}
+  - {type: line-break, offset: 1480, content: '', id: KR4c0002_SBCK_002-5b03}
+  - {type: 'kr:newline', offset: 1498, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl105}
+  - {type: line-break, offset: 1498, content: '', id: KR4c0002_SBCK_002-5b04}
+  - {type: 'kr:newline', offset: 1516, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl106}
+  - {type: line-break, offset: 1516, content: '', id: KR4c0002_SBCK_002-5b05}
+  - {type: 'kr:newline', offset: 1520, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl107}
+  - {type: line-break, offset: 1520, content: '', id: KR4c0002_SBCK_002-5b06}
+  - {type: variant, offset: 1526, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 1538, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl108}
+  - {type: line-break, offset: 1538, content: '', id: KR4c0002_SBCK_002-5b07}
+  - {type: 'kr:newline', offset: 1556, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl109}
+  - {type: line-break, offset: 1556, content: '', id: KR4c0002_SBCK_002-5b08}
+  - {type: variant, offset: 1558, length: 1, content: 冤, SBCK: 􅁈}
+  - {type: 'kr:newline', offset: 1560, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl110}
+  - {type: line-break, offset: 1560, content: '', id: KR4c0002_SBCK_002-5b09}
+  - {type: 'kr:newline', offset: 1578, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl111}
+  - {type: line-break, offset: 1578, content: '', id: KR4c0002_SBCK_002-5b10}
+  - {type: 'kr:newline', offset: 1596, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl112}
+  - {type: line-break, offset: 1596, content: '', id: KR4c0002_SBCK_002-5b11}
+  - {type: variant, offset: 1598, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: 'kr:newline', offset: 1600, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl113}
+  - {type: page-break, offset: 1600, content: '', id: KR4c0002_SBCK_002-6a}
+  - {type: 'kr:newline', offset: 1600, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl114}
+  - {type: line-break, offset: 1600, content: '', id: KR4c0002_SBCK_002-6a01}
+  - {type: 'kr:newline', offset: 1618, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl115}
+  - {type: line-break, offset: 1618, content: '', id: KR4c0002_SBCK_002-6a02}
+  - {type: 'kr:newline', offset: 1636, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl116}
+  - {type: line-break, offset: 1636, content: '', id: KR4c0002_SBCK_002-6a03}
+  - {type: 'kr:newline', offset: 1640, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl117}
+  - {type: line-break, offset: 1640, content: '', id: KR4c0002_SBCK_002-6a04}
+  - {type: variant, offset: 1642, length: 1, content: 丗, WYG: 世}
+  - {type: variant, offset: 1646, length: 1, content: 劫, WYG: 刼}
+  - {type: variant, offset: 1652, length: 1, content: 這, WYG: 若}
+  - {type: 'kr:newline', offset: 1658, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl118}
+  - {type: line-break, offset: 1658, content: '', id: KR4c0002_SBCK_002-6a05}
+  - {type: 'kr:newline', offset: 1660, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl119}
+  - {type: line-break, offset: 1660, content: '', id: KR4c0002_SBCK_002-6a06}
+  - {type: variant, offset: 1660, length: 443, content: 我詩也是詩有人喚作偈詩偈揔一般讀時須子細緩緩細披㝷不得生容易依此學修行大有可笑事有偈有千萬卒急述應難若要相知者但入天台山巖中深處坐說理及談玄共我不相見對靣似千山丗間億萬人靣孔不相似借問何因縁致令遣如此各執一般見互說非兼是但自修己身不要言他己男女爲㛰嫁俗務是常儀自量其事力何用廣張施取債誇人我論情入骨癡殺他雞犬命身死墮阿鼻丗上一種人出性常多事終日傍街衢不離諸酒肆爲他作保見替他說道理一朝有乖張過咎全歸你我勸出家輩須知教法深專心求出離輙莫染貪婬大有俗中士知非不愛金故知君子志任運聽浮沈寒山住寒山拾得自拾得凡愚豈見知豐干却相識見時不可見覓時何處覓借問有何縁向道無爲力從來是拾得不是偶然稱别無親眷屬寒山是我兄兩人心相似誰能徇俗情若問年多少黄河幾度清若解捉老䑕不在五白猫若能悟理性那由錦繡包眞珠入席袋佛性止蓬茅一羣取相漢用意揔無交運心常寛廣此則名爲布輟已惠於人方可名爲施後來人不知焉能㑹此義未設一庸僧早擬望富貴獼猴尚教得人何不憤發前車旣落阬後車須改轍若也不知此恐君惡合殺此來是夜义變即成菩薩君不見, WYG: ''}
+  - {type: 'kr:newline', offset: 1678, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl120}
+  - {type: line-break, offset: 1678, content: '', id: KR4c0002_SBCK_002-6a07}
+  - {type: 'kr:newline', offset: 1696, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl121}
+  - {type: line-break, offset: 1696, content: '', id: KR4c0002_SBCK_002-6a08}
+  - {type: variant, offset: 1698, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 1700, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl122}
+  - {type: line-break, offset: 1700, content: '', id: KR4c0002_SBCK_002-6a09}
+  - {type: 'kr:newline', offset: 1718, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl123}
+  - {type: line-break, offset: 1718, content: '', id: KR4c0002_SBCK_002-6a10}
+  - {type: variant, offset: 1722, length: 1, content: 深, SBCK: 􅀷}
+  - {type: variant, offset: 1725, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 1736, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl124}
+  - {type: line-break, offset: 1736, content: '', id: KR4c0002_SBCK_002-6a11}
+  - {type: 'kr:newline', offset: 1740, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl125}
+  - {type: page-break, offset: 1740, content: '', id: KR4c0002_SBCK_002-6b}
+  - {type: 'kr:newline', offset: 1740, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl126}
+  - {type: line-break, offset: 1740, content: '', id: KR4c0002_SBCK_002-6b01}
+  - {type: 'kr:newline', offset: 1758, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl127}
+  - {type: line-break, offset: 1758, content: '', id: KR4c0002_SBCK_002-6b02}
+  - {type: variant, offset: 1766, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 1776, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl128}
+  - {type: line-break, offset: 1776, content: '', id: KR4c0002_SBCK_002-6b03}
+  - {type: 'kr:newline', offset: 1780, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl129}
+  - {type: line-break, offset: 1780, content: '', id: KR4c0002_SBCK_002-6b04}
+  - {type: 'kr:newline', offset: 1798, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl130}
+  - {type: line-break, offset: 1798, content: '', id: KR4c0002_SBCK_002-6b05}
+  - {type: 'kr:newline', offset: 1816, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl131}
+  - {type: line-break, offset: 1816, content: '', id: KR4c0002_SBCK_002-6b06}
+  - {type: 'kr:newline', offset: 1820, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl132}
+  - {type: line-break, offset: 1820, content: '', id: KR4c0002_SBCK_002-6b07}
+  - {type: 'kr:newline', offset: 1838, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl133}
+  - {type: line-break, offset: 1838, content: '', id: KR4c0002_SBCK_002-6b08}
+  - {type: variant, offset: 1847, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 1856, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl134}
+  - {type: line-break, offset: 1856, content: '', id: KR4c0002_SBCK_002-6b09}
+  - {type: 'kr:newline', offset: 1860, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl135}
+  - {type: line-break, offset: 1860, content: '', id: KR4c0002_SBCK_002-6b10}
+  - {type: variant, offset: 1869, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 1878, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl136}
+  - {type: line-break, offset: 1878, content: '', id: KR4c0002_SBCK_002-6b11}
+  - {type: 'kr:newline', offset: 1896, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl137}
+  - {type: page-break, offset: 1896, content: '', id: KR4c0002_SBCK_002-7a}
+  - {type: 'kr:newline', offset: 1896, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl138}
+  - {type: line-break, offset: 1896, content: '', id: KR4c0002_SBCK_002-7a01}
+  - {type: 'kr:newline', offset: 1900, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl139}
+  - {type: line-break, offset: 1900, content: '', id: KR4c0002_SBCK_002-7a02}
+  - {type: 'kr:newline', offset: 1918, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl140}
+  - {type: line-break, offset: 1918, content: '', id: KR4c0002_SBCK_002-7a03}
+  - {type: 'kr:newline', offset: 1936, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl141}
+  - {type: line-break, offset: 1936, content: '', id: KR4c0002_SBCK_002-7a04}
+  - {type: 'kr:newline', offset: 1940, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl142}
+  - {type: line-break, offset: 1940, content: '', id: KR4c0002_SBCK_002-7a05}
+  - {type: 'kr:newline', offset: 1958, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl143}
+  - {type: line-break, offset: 1958, content: '', id: KR4c0002_SBCK_002-7a06}
+  - {type: 'kr:newline', offset: 1976, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl144}
+  - {type: line-break, offset: 1976, content: '', id: KR4c0002_SBCK_002-7a07}
+  - {type: 'kr:newline', offset: 1980, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl145}
+  - {type: line-break, offset: 1980, content: '', id: KR4c0002_SBCK_002-7a08}
+  - {type: 'kr:newline', offset: 1998, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl146}
+  - {type: line-break, offset: 1998, content: '', id: KR4c0002_SBCK_002-7a09}
+  - {type: 'kr:newline', offset: 2016, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl147}
+  - {type: line-break, offset: 2016, content: '', id: KR4c0002_SBCK_002-7a10}
+  - {type: 'kr:newline', offset: 2020, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl148}
+  - {type: line-break, offset: 2020, content: '', id: KR4c0002_SBCK_002-7a11}
+  - {type: 'kr:newline', offset: 2038, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl149}
+  - {type: page-break, offset: 2038, content: '', id: KR4c0002_SBCK_002-7b}
+  - {type: 'kr:newline', offset: 2038, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl150}
+  - {type: line-break, offset: 2038, content: '', id: KR4c0002_SBCK_002-7b01}
+  - {type: 'kr:newline', offset: 2056, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl151}
+  - {type: line-break, offset: 2056, content: '', id: KR4c0002_SBCK_002-7b02}
+  - {type: 'kr:newline', offset: 2060, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl152}
+  - {type: line-break, offset: 2060, content: '', id: KR4c0002_SBCK_002-7b03}
+  - {type: 'kr:newline', offset: 2078, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl153}
+  - {type: line-break, offset: 2078, content: '', id: KR4c0002_SBCK_002-7b04}
+  - {type: 'kr:newline', offset: 2096, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl154}
+  - {type: line-break, offset: 2096, content: '', id: KR4c0002_SBCK_002-7b05}
+  - {type: 'kr:newline', offset: 2100, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl155}
+  - {type: line-break, offset: 2100, content: '', id: KR4c0002_SBCK_002-7b06}
+  - {type: variant, offset: 2105, length: 9, content: 之中紛擾擾只爲無明, WYG: 如轉輪浮生若流水蠢蠢諸品􅁼貪生}
+  - {type: variant, offset: 2115, length: 213, content: 了絶一念不生心澄然無去無來不生滅故林又斬新剡源谿上人天姥峽關嶺通同次海津灣深曲島間淼淼水雲雲借問嵩禪客日輪何處暾自笑老夫筋力敗偏戀松巖愛獨遊可歎往年至今日任運還同不繫舟一入雙谿不計春鍊㬥黄精幾許斤鑪竈石鍋頻煑沸土甑乆烝氣味珍誰來幽谷餐仙食獨向雲泉更勿人延齡夀盡招手石一作拍手去此棲終不出山門躑躅一羣羊沿山又入谷看人貪竹塞且遭豺狼牧元不出孳生便將充口腹從頭喫至尾無餘肉銀星釘稱衡緑絲作稱紐買人推向前賣人推向後不顧他心怨唯言我好手, WYG: 覺}
+  - {type: 'kr:newline', offset: 2118, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl156}
+  - {type: line-break, offset: 2118, content: '', id: KR4c0002_SBCK_002-7b07}
+  - {type: 'kr:newline', offset: 2131, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl157}
+  - {type: line-break, offset: 2131, content: '', id: KR4c0002_SBCK_002-7b08}
+  - {type: variant, offset: 2144, length: 1, content: 關, SBCK: 􅀜}
+  - {type: 'kr:newline', offset: 2149, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl158}
+  - {type: line-break, offset: 2149, content: '', id: KR4c0002_SBCK_002-7b09}
+  - {type: variant, offset: 2152, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 2167, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl159}
+  - {type: line-break, offset: 2167, content: '', id: KR4c0002_SBCK_002-7b10}
+  - {type: 'kr:newline', offset: 2171, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl160}
+  - {type: line-break, offset: 2171, content: '', id: KR4c0002_SBCK_002-7b11}
+  - {type: variant, offset: 2172, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: 'kr:newline', offset: 2189, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl161}
+  - {type: page-break, offset: 2189, content: '', id: KR4c0002_SBCK_002-8a}
+  - {type: 'kr:newline', offset: 2189, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl162}
+  - {type: line-break, offset: 2189, content: '', id: KR4c0002_SBCK_002-8a01}
+  - {type: 'kr:newline', offset: 2199, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl163}
+  - {type: line-break, offset: 2199, content: '', id: KR4c0002_SBCK_002-8a02}
+  - {type: 'kr:newline', offset: 2217, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl164}
+  - {type: line-break, offset: 2217, content: '', id: KR4c0002_SBCK_002-8a03}
+  - {type: 'kr:newline', offset: 2235, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl165}
+  - {type: line-break, offset: 2235, content: '', id: KR4c0002_SBCK_002-8a04}
+  - {type: punctuation, offset: 2248, content: (, id: KR4c0002_krp_002-bkkpn7}
+  - {type: punctuation, offset: 2251, content: /, id: KR4c0002_krp_002-bkkpn8}
+  - {type: punctuation, offset: 2253, content: ), id: KR4c0002_krp_002-bkkpn9}
+  - {type: 'kr:newline', offset: 2255, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl166}
+  - {type: line-break, offset: 2255, content: '', id: KR4c0002_SBCK_002-8a05}
+  - {type: 'kr:newline', offset: 2260, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl167}
+  - {type: line-break, offset: 2260, content: '', id: KR4c0002_SBCK_002-8a06}
+  - {type: variant, offset: 2265, length: 1, content: 沿, SBCK: 􅆓}
+  - {type: 'kr:newline', offset: 2278, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl168}
+  - {type: line-break, offset: 2278, content: '', id: KR4c0002_SBCK_002-8a07}
+  - {type: 'kr:newline', offset: 2295, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl169}
+  - {type: line-break, offset: 2295, content: '', id: KR4c0002_SBCK_002-8a08}
+  - {type: indent, offset: 2295, content: 　, id: KR4c0002_krp_002-bkkind65}
+  - {type: variant, offset: 2297, length: 1, content: 肉, SBCK: 􅁏}
+  - {type: 'kr:newline', offset: 2298, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl170}
+  - {type: line-break, offset: 2298, content: '', id: KR4c0002_SBCK_002-8a09}
+  - {type: 'kr:newline', offset: 2316, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl171}
+  - {type: line-break, offset: 2316, content: '', id: KR4c0002_SBCK_002-8a10}
+  - {type: variant, offset: 2329, length: 25, content: 去見閻王背後挿掃箒閉門私造罪準擬免灾殃𬒳他惡部童抄, WYG: 汝㸔朝垂露能}
+  - {type: 'kr:newline', offset: 2334, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl172}
+  - {type: line-break, offset: 2334, content: '', id: KR4c0002_SBCK_002-8a11}
+  - {type: 'kr:newline', offset: 2338, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl173}
+  - {type: page-break, offset: 2338, content: '', id: KR4c0002_SBCK_002-8b}
+  - {type: 'kr:newline', offset: 2338, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl174}
+  - {type: line-break, offset: 2338, content: '', id: KR4c0002_SBCK_002-8b01}
+  - {type: variant, offset: 2348, length: 1, content: 𬒳, SBCK: 􅀍}
+  - {type: variant, offset: 2355, length: 23, content: 報閻王縱不入鑊湯亦須卧鐵牀不許雇人替自作自身當, WYG: 㡬時子}
+  - {type: 'kr:newline', offset: 2356, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl175}
+  - {type: line-break, offset: 2356, content: '', id: KR4c0002_SBCK_002-8b02}
+  - {type: 'kr:newline', offset: 2374, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl176}
+  - {type: line-break, offset: 2374, content: '', id: KR4c0002_SBCK_002-8b03}
+  - {type: 'kr:newline', offset: 2378, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl177}
+  - {type: line-break, offset: 2378, content: '', id: KR4c0002_SBCK_002-8b04}
+  - {type: variant, offset: 2384, length: 1, content: 道, WYG: 樂}
+  - {type: variant, offset: 2387, length: 1, content: 樂, WYG: 趣}
+  - {type: variant, offset: 2394, length: 0, content: '', WYG: 多}
+  - {type: variant, offset: 2395, length: 2, content: 多慜, WYG: 憫}
+  - {type: 'kr:newline', offset: 2396, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl178}
+  - {type: line-break, offset: 2396, content: '', id: KR4c0002_SBCK_002-8b05}
+  - {type: variant, offset: 2400, length: 1, content: 慜, WYG: 憫}
+  - {type: 'kr:newline', offset: 2408, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl179}
+  - {type: line-break, offset: 2408, content: '', id: KR4c0002_SBCK_002-8b06}
+  - {type: variant, offset: 2416, length: 1, content: 居, WYG: 拘}
+  - {type: variant, offset: 2425, length: 1, content: 精, WYG: 晶}
+  - {type: 'kr:newline', offset: 2426, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl180}
+  - {type: line-break, offset: 2426, content: '', id: KR4c0002_SBCK_002-8b07}
+  - {type: 'kr:newline', offset: 2436, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl181}
+  - {type: line-break, offset: 2436, content: '', id: KR4c0002_SBCK_002-8b08}
+  - {type: variant, offset: 2436, length: 270, content: 少年學書劒叱馭到荆州聞伐匈奴盡婆娑無處遊歸來翠巖下席草翫清流壯士志未騁獼猴騎土牛三界如轉輪浮生若流水蠢蠢諸品類貪生不覺死汝看朝垂露能得幾時子閑入天台洞訪人人不知寒山爲伴侣松下噉靈芝毎談今古事嗟見丗愚癡箇箇入地獄早晚出頭時古佛路凄凄愚人到却迷只縁前業重所以不能知欲識無爲理心中不掛絲生生勤苦學必定覩天師各有天眞佛號之爲寳王珠光日夜照玄妙卒難量盲人常兀兀那肯怕灾殃唯貪婬泆業此輩實堪傷出家求出離哀念苦衆生助佛爲揚化令教選路行何曾解救苦恣意亂縱横一時同受溺俱落大深阬常飲三毒酒昬昬都不知將錢作夢事夢事成鐵圍以苦欲捨苦捨苦無出期應須早覺悟覺悟自歸依, WYG: ''}
+  - {type: 'kr:newline', offset: 2454, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl182}
+  - {type: line-break, offset: 2454, content: '', id: KR4c0002_SBCK_002-8b09}
+  - {type: 'kr:newline', offset: 2472, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl183}
+  - {type: line-break, offset: 2472, content: '', id: KR4c0002_SBCK_002-8b10}
+  - {type: variant, offset: 2473, length: 1, content: 騎, SBCK: 􅀐}
+  - {type: 'kr:newline', offset: 2476, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl184}
+  - {type: line-break, offset: 2476, content: '', id: KR4c0002_SBCK_002-8b11}
+  - {type: variant, offset: 2490, length: 1, content: 類, SBCK: 􅀋}
+  - {type: 'kr:newline', offset: 2494, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl185}
+  - {type: page-break, offset: 2494, content: '', id: KR4c0002_SBCK_002-9a}
+  - {type: 'kr:newline', offset: 2494, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl186}
+  - {type: line-break, offset: 2494, content: '', id: KR4c0002_SBCK_002-9a01}
+  - {type: variant, offset: 2494, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: 'kr:newline', offset: 2506, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl187}
+  - {type: line-break, offset: 2506, content: '', id: KR4c0002_SBCK_002-9a02}
+  - {type: 'kr:newline', offset: 2524, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl188}
+  - {type: line-break, offset: 2524, content: '', id: KR4c0002_SBCK_002-9a03}
+  - {type: 'kr:newline', offset: 2542, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl189}
+  - {type: line-break, offset: 2542, content: '', id: KR4c0002_SBCK_002-9a04}
+  - {type: 'kr:newline', offset: 2546, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl190}
+  - {type: line-break, offset: 2546, content: '', id: KR4c0002_SBCK_002-9a05}
+  - {type: 'kr:newline', offset: 2564, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl191}
+  - {type: line-break, offset: 2564, content: '', id: KR4c0002_SBCK_002-9a06}
+  - {type: 'kr:newline', offset: 2582, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl192}
+  - {type: line-break, offset: 2582, content: '', id: KR4c0002_SBCK_002-9a07}
+  - {type: 'kr:newline', offset: 2586, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl193}
+  - {type: line-break, offset: 2586, content: '', id: KR4c0002_SBCK_002-9a08}
+  - {type: 'kr:newline', offset: 2604, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl194}
+  - {type: line-break, offset: 2604, content: '', id: KR4c0002_SBCK_002-9a09}
+  - {type: 'kr:newline', offset: 2622, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl195}
+  - {type: line-break, offset: 2622, content: '', id: KR4c0002_SBCK_002-9a10}
+  - {type: 'kr:newline', offset: 2626, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl196}
+  - {type: line-break, offset: 2626, content: '', id: KR4c0002_SBCK_002-9a11}
+  - {type: variant, offset: 2639, length: 1, content: 揚, SBCK: 􅀭}
+  - {type: 'kr:newline', offset: 2644, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl197}
+  - {type: page-break, offset: 2644, content: '', id: KR4c0002_SBCK_002-9b}
+  - {type: 'kr:newline', offset: 2644, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl198}
+  - {type: line-break, offset: 2644, content: '', id: KR4c0002_SBCK_002-9b01}
+  - {type: 'kr:newline', offset: 2662, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl199}
+  - {type: line-break, offset: 2662, content: '', id: KR4c0002_SBCK_002-9b02}
+  - {type: variant, offset: 2664, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 2666, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl200}
+  - {type: line-break, offset: 2666, content: '', id: KR4c0002_SBCK_002-9b03}
+  - {type: 'kr:newline', offset: 2684, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl201}
+  - {type: line-break, offset: 2684, content: '', id: KR4c0002_SBCK_002-9b04}
+  - {type: variant, offset: 2699, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: variant, offset: 2701, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: 'kr:newline', offset: 2702, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl202}
+  - {type: line-break, offset: 2702, content: '', id: KR4c0002_SBCK_002-9b05}
+  - {type: 'kr:newline', offset: 2706, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl203}
+  - {type: line-break, offset: 2706, content: '', id: KR4c0002_SBCK_002-9b06}
+  - {type: page-break, offset: 2706, content: '', id: KR4c0002_WYG_002-7b, image: WYG1065/WYG1065-0059d.png}
+  - {type: variant, offset: 2712, length: 3, content: 重幽谷, WYG: 尋}
+  - {type: variant, offset: 2716, length: 1, content: 深, SBCK: 􅀷}
+  - {type: variant, offset: 2716, length: 1, content: 深, WYG: ''}
+  - {type: variant, offset: 2720, length: 0, content: '', WYG: 隱自深}
+  - {type: 'kr:newline', offset: 2724, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl204}
+  - {type: line-break, offset: 2724, content: '', id: KR4c0002_SBCK_002-9b07}
+  - {type: 'kr:newline', offset: 2734, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl205}
+  - {type: line-break, offset: 2734, content: '', id: KR4c0002_SBCK_002-9b08}
+  - {type: variant, offset: 2734, length: 62, content: 後來出家子論情入骨癡本來求解脫却見受驅馳終朝遊俗舎禮念作威儀博錢沽酒喫翻成客作兒若論常快活唯有隱居人林花長似錦四季色常新或向, WYG: 自笑老夫筋力敗偏戀松}
+  - {type: 'kr:newline', offset: 2752, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl206}
+  - {type: line-break, offset: 2752, content: '', id: KR4c0002_SBCK_002-9b09}
+  - {type: 'kr:newline', offset: 2770, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl207}
+  - {type: line-break, offset: 2770, content: '', id: KR4c0002_SBCK_002-9b10}
+  - {type: 'kr:newline', offset: 2774, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl208}
+  - {type: line-break, offset: 2774, content: '', id: KR4c0002_SBCK_002-9b11}
+  - {type: 'kr:newline', offset: 2792, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl209}
+  - {type: page-break, offset: 2792, content: '', id: KR4c0002_SBCK_002-10a}
+  - {type: 'kr:newline', offset: 2792, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl210}
+  - {type: line-break, offset: 2792, content: '', id: KR4c0002_SBCK_002-10a01}
+  - {type: variant, offset: 2797, length: 23, content: 間坐旋瞻見桂輪雖然身暢逸却念丗間人我見出家人揔, WYG: ''}
+  - {type: 'kr:newline', offset: 2810, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl211}
+  - {type: line-break, offset: 2810, content: '', id: KR4c0002_SBCK_002-10a02}
+  - {type: 'kr:newline', offset: 2814, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl212}
+  - {type: line-break, offset: 2814, content: '', id: KR4c0002_SBCK_002-10a03}
+  - {type: variant, offset: 2821, length: 42, content: 喫酒肉此合上天堂却沈歸地獄念得兩卷經欺他道鄽俗豈知鄽俗士大有根性熟下五首與前長偈語句, WYG: 獨㳺可嘆徃年至今日任運還}
+  - {type: variant, offset: 2823, length: 1, content: 肉, SBCK: 􅁏}
+  - {type: 'kr:newline', offset: 2832, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl213}
+  - {type: line-break, offset: 2832, content: '', id: KR4c0002_SBCK_002-10a04}
+  - {type: variant, offset: 2842, length: 1, content: 鄽, SBCK: 􅆵}
+  - {type: variant, offset: 2846, length: 1, content: 鄽, SBCK: 􅆵}
+  - {type: 'kr:newline', offset: 2850, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl214}
+  - {type: line-break, offset: 2850, content: '', id: KR4c0002_SBCK_002-10a05}
+  - {type: punctuation, offset: 2854, content: (, id: KR4c0002_krp_002-bkkpn10}
+  - {type: punctuation, offset: 2859, content: /, id: KR4c0002_krp_002-bkkpn11}
+  - {type: punctuation, offset: 2864, content: ), id: KR4c0002_krp_002-bkkpn12}
+  - {type: 'kr:newline', offset: 2864, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl215}
+  - {type: line-break, offset: 2864, content: '', id: KR4c0002_SBCK_002-10a06}
+  - {type: variant, offset: 2864, length: 106, content: 我見頑鈍人燈心柱須彌蟻子齧大樹焉知氣力微學咬兩莖菜言與祖師齊火急求懺悔從今輙莫迷君見月光明照燭四天下圎暉掛太虚瑩淨能蕭灑人道有虧盈我見無衰謝狀似摩尼珠光明無晝夜余住無方所盤泊無爲理時陟涅盤山或翫香林寺㝷常只是閑言, WYG: ''}
+  - {type: 'kr:newline', offset: 2882, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl216}
+  - {type: line-break, offset: 2882, content: '', id: KR4c0002_SBCK_002-10a07}
+  - {type: 'kr:newline', offset: 2900, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl217}
+  - {type: line-break, offset: 2900, content: '', id: KR4c0002_SBCK_002-10a08}
+  - {type: 'kr:newline', offset: 2904, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl218}
+  - {type: line-break, offset: 2904, content: '', id: KR4c0002_SBCK_002-10a09}
+  - {type: 'kr:newline', offset: 2922, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl219}
+  - {type: line-break, offset: 2922, content: '', id: KR4c0002_SBCK_002-10a10}
+  - {type: 'kr:newline', offset: 2940, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl220}
+  - {type: line-break, offset: 2940, content: '', id: KR4c0002_SBCK_002-10a11}
+  - {type: 'kr:newline', offset: 2944, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl221}
+  - {type: page-break, offset: 2944, content: '', id: KR4c0002_SBCK_002-10b}
+  - {type: 'kr:newline', offset: 2944, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl222}
+  - {type: line-break, offset: 2944, content: '', id: KR4c0002_SBCK_002-10b01}
+  - {type: variant, offset: 2956, length: 1, content: 涅, SBCK: 􅄺}
+  - {type: 'kr:newline', offset: 2962, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl223}
+  - {type: line-break, offset: 2962, content: '', id: KR4c0002_SBCK_002-10b02}
+  - {type: variant, offset: 2971, length: 107, content: 干名利東海變桒田我心誰管你左手握驪珠右手執慧劔先破無明賊神珠自吐燄傷嗟愚癡人貪愛那生猒一墮三途間始覺前程險般若酒泠泠飲多人易醒余住天台山凡愚那見形常遊深谷洞終不逐時情無思亦無慮無辱也無榮此下與寒山詩大同小異語意相渉, WYG: 繋舟}
+  - {type: 'kr:newline', offset: 2980, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl224}
+  - {type: line-break, offset: 2980, content: '', id: KR4c0002_SBCK_002-10b03}
+  - {type: 'kr:newline', offset: 2984, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl225}
+  - {type: line-break, offset: 2984, content: '', id: KR4c0002_SBCK_002-10b04}
+  - {type: 'kr:newline', offset: 3002, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl226}
+  - {type: line-break, offset: 3002, content: '', id: KR4c0002_SBCK_002-10b05}
+  - {type: 'kr:newline', offset: 3020, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl227}
+  - {type: line-break, offset: 3020, content: '', id: KR4c0002_SBCK_002-10b06}
+  - {type: variant, offset: 3020, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: 'kr:newline', offset: 3024, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl228}
+  - {type: line-break, offset: 3024, content: '', id: KR4c0002_SBCK_002-10b07}
+  - {type: 'kr:newline', offset: 3042, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl229}
+  - {type: line-break, offset: 3042, content: '', id: KR4c0002_SBCK_002-10b08}
+  - {type: variant, offset: 3046, length: 1, content: 深, SBCK: 􅀷}
+  - {type: 'kr:newline', offset: 3060, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl230}
+  - {type: line-break, offset: 3060, content: '', id: KR4c0002_SBCK_002-10b09}
+  - {type: punctuation, offset: 3064, content: (, id: KR4c0002_krp_002-bkkpn13}
+  - {type: punctuation, offset: 3071, content: /, id: KR4c0002_krp_002-bkkpn14}
+  - {type: punctuation, offset: 3078, content: ), id: KR4c0002_krp_002-bkkpn15}
+  - {type: 'kr:newline', offset: 3078, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl231}
+  - {type: line-break, offset: 3078, content: '', id: KR4c0002_SBCK_002-10b10}
+  - {type: 'kr:newline', offset: 3096, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl232}
+  - {type: line-break, offset: 3096, content: '', id: KR4c0002_SBCK_002-10b11}
+  - {type: 'kr:newline', offset: 3106, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl233}
+  - {type: page-break, offset: 3106, content: '', id: KR4c0002_SBCK_002-11a}
+  - {type: 'kr:newline', offset: 3106, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl234}
+  - {type: line-break, offset: 3106, content: '', id: KR4c0002_SBCK_002-11a01}
+  - {type: variant, offset: 3106, length: 1, content: 平, WYG: 君不見三界之中紛擾擾只為無明不自了一念不}
+  - {type: variant, offset: 3108, length: 37, content: 何所憂此丗隨縁過日月如逝波光隂石中火任他天地移我暢巖中坐嗟見多知漢終日枉用, WYG: ''}
+  - {type: 'kr:newline', offset: 3124, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl235}
+  - {type: line-break, offset: 3124, content: '', id: KR4c0002_SBCK_002-11a02}
+  - {type: 'kr:newline', offset: 3136, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl236}
+  - {type: line-break, offset: 3136, content: '', id: KR4c0002_SBCK_002-11a03}
+  - {type: variant, offset: 3146, length: 1, content: 歧, WYG: ''}
+  - {type: variant, offset: 3148, length: 13, content: 逞嘍囉欺謾一切人唯作地獄滓, WYG: 絶無去無來}
+  - {type: 'kr:newline', offset: 3154, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl237}
+  - {type: line-break, offset: 3154, content: '', id: KR4c0002_SBCK_002-11a04}
+  - {type: variant, offset: 3162, length: 16, content: 修來丗因忽爾無常到定知亂紛紛迢迢, WYG: 生滅寒}
+  - {type: page-break, offset: 3162, content: '', id: KR4c0002_WYG_002-8a, image: WYG1065/WYG1065-0060a.png}
+  - {type: page-break, offset: 3162, content: '', id: KR4c0002_WYG_002-8b, image: WYG1065/WYG1065-0060b.png}
+  - {type: 'kr:newline', offset: 3172, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl238}
+  - {type: line-break, offset: 3172, content: '', id: KR4c0002_SBCK_002-11a05}
+  - {type: 'kr:newline', offset: 3176, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl239}
+  - {type: line-break, offset: 3176, content: '', id: KR4c0002_SBCK_002-11a06}
+  - {type: variant, offset: 3179, length: 323, content: 徑峻萬仞險隘危石橋莓苔緑時見白雲飛瀑布懸如練月影落潭暉更登華頂上猶待孤鶴期松月冷颼颼片片雲霞起匼匝幾重山縱目千萬里谿潭水澄澄徹底鏡相似可貴靈臺物七寳莫能比丗有多解人愚癡學閑文不憂當來果唯知造惡因見佛不解禮覩僧倍生瞋五逆十惡輩三毒以爲鄰死去入地獄未有出頭辰人生浮丗中箇箇願富貴髙堂車馬多一呼百諾至吞併他田宅準擬承後嗣未逾七十秋冰消瓦解去水浸泥彈丸思量無道理浮漚夢幻身百年能幾幾不解細思惟將言長不死誅剥壘千金留將與妻子雲林最幽棲傍澗枕月谿松拂盤陁石甘泉涌凄凄靜坐偏佳麗虛巖曚霧迷怡然居憇地日以下缺可笑是林泉數里少人煙雲從巖嶂起瀑布水潺潺猨啼唱道曲虎嘨出人間松風清颯颯鳥語聲關關獨步繞石澗孤陟上峯巒時坐盤陀石偃仰攀蘿沿遥望城隍處惟聞閙喧喧此首係别本増入, WYG: 詩集}
+  - {type: 'kr:newline', offset: 3194, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl240}
+  - {type: line-break, offset: 3194, content: '', id: KR4c0002_SBCK_002-11a07}
+  - {type: 'kr:newline', offset: 3212, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl241}
+  - {type: line-break, offset: 3212, content: '', id: KR4c0002_SBCK_002-11a08}
+  - {type: variant, offset: 3213, length: 1, content: 孤, SBCK: 􅀌}
+  - {type: 'kr:newline', offset: 3216, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl242}
+  - {type: line-break, offset: 3216, content: '', id: KR4c0002_SBCK_002-11a09}
+  - {type: 'kr:newline', offset: 3234, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl243}
+  - {type: line-break, offset: 3234, content: '', id: KR4c0002_SBCK_002-11a10}
+  - {type: 'kr:newline', offset: 3252, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl244}
+  - {type: line-break, offset: 3252, content: '', id: KR4c0002_SBCK_002-11a11}
+  - {type: 'kr:newline', offset: 3256, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl245}
+  - {type: page-break, offset: 3256, content: '', id: KR4c0002_SBCK_002-11b}
+  - {type: 'kr:newline', offset: 3256, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl246}
+  - {type: line-break, offset: 3256, content: '', id: KR4c0002_SBCK_002-11b01}
+  - {type: 'kr:newline', offset: 3274, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl247}
+  - {type: line-break, offset: 3274, content: '', id: KR4c0002_SBCK_002-11b02}
+  - {type: 'kr:newline', offset: 3292, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl248}
+  - {type: line-break, offset: 3292, content: '', id: KR4c0002_SBCK_002-11b03}
+  - {type: 'kr:newline', offset: 3306, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl249}
+  - {type: line-break, offset: 3306, content: '', id: KR4c0002_SBCK_002-11b04}
+  - {type: 'kr:newline', offset: 3324, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl250}
+  - {type: line-break, offset: 3324, content: '', id: KR4c0002_SBCK_002-11b05}
+  - {type: 'kr:newline', offset: 3342, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl251}
+  - {type: line-break, offset: 3342, content: '', id: KR4c0002_SBCK_002-11b06}
+  - {type: 'kr:newline', offset: 3346, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl252}
+  - {type: line-break, offset: 3346, content: '', id: KR4c0002_SBCK_002-11b07}
+  - {type: 'kr:newline', offset: 3364, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl253}
+  - {type: line-break, offset: 3364, content: '', id: KR4c0002_SBCK_002-11b08}
+  - {type: 'kr:newline', offset: 3382, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl254}
+  - {type: line-break, offset: 3382, content: '', id: KR4c0002_SBCK_002-11b09}
+  - {type: 'kr:newline', offset: 3386, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl255}
+  - {type: line-break, offset: 3386, content: '', id: KR4c0002_SBCK_002-11b10}
+  - {type: 'kr:newline', offset: 3404, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl256}
+  - {type: line-break, offset: 3404, content: '', id: KR4c0002_SBCK_002-11b11}
+  - {type: 'kr:newline', offset: 3422, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl257}
+  - {type: page-break, offset: 3422, content: '', id: KR4c0002_SBCK_002-12a}
+  - {type: 'kr:newline', offset: 3422, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl258}
+  - {type: line-break, offset: 3422, content: '', id: KR4c0002_SBCK_002-12a01}
+  - {type: punctuation, offset: 3422, content: (, id: KR4c0002_krp_002-bkkpn16}
+  - {type: punctuation, offset: 3424, content: /, id: KR4c0002_krp_002-bkkpn17}
+  - {type: punctuation, offset: 3425, content: ), id: KR4c0002_krp_002-bkkpn18}
+  - {type: 'kr:newline', offset: 3425, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl259}
+  - {type: line-break, offset: 3425, content: '', id: KR4c0002_SBCK_002-12a02}
+  - {type: 'kr:newline', offset: 3443, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl260}
+  - {type: line-break, offset: 3443, content: '', id: KR4c0002_SBCK_002-12a03}
+  - {type: 'kr:newline', offset: 3461, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl261}
+  - {type: line-break, offset: 3461, content: '', id: KR4c0002_SBCK_002-12a04}
+  - {type: variant, offset: 3470, length: 1, content: 孤, SBCK: 􅀌}
+  - {type: 'kr:newline', offset: 3479, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl262}
+  - {type: line-break, offset: 3479, content: '', id: KR4c0002_SBCK_002-12a05}
+  - {type: punctuation, offset: 3495, content: (, id: KR4c0002_krp_002-bkkpn19}
+  - {type: punctuation, offset: 3499, content: /, id: KR4c0002_krp_002-bkkpn20}
+  - {type: punctuation, offset: 3502, content: ), id: KR4c0002_krp_002-bkkpn21}
+  - {type: 'kr:newline', offset: 3502, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl263}
+  - {type: page-break, offset: 3502, content: '', id: KR4c0002_SBCK_002-12b}
+  - {type: 'kr:newline', offset: 3502, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl264}
+  - {type: page-break, offset: 3502, content: '', id: KR4c0002_SBCK_002-12b}
+  - {type: 'kr:newline', offset: 3502, content: '
+
+      ', id: KR4c0002_krp_002-bkkkrnewl265}
+  back: []
+hash: sha256:3371c5218fc1931e54329c58251b2d46ead07b791ce93cf527dc4fc2732fbb4f

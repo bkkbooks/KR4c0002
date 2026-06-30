@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR4c0002/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4c0002/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寒山子詩集
+  date: '2015-09-11 07:44:27.799918'
+  source:
+    repository: kanripo
+    path: KR4c0002
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4c0002_000-WYG.yaml, hash: 'sha256:c9c3d06370ba8434b011c8c10395c126e532ebeac9577f8514cccbad215defc1'}
+  - {seq: 1, filename: KR4c0002_001-WYG.yaml, hash: 'sha256:0ec3ac920e13e20a84b784dfbd5132d7ba92604de2bb374564041c29aabd3c2d'}
+  - {seq: 2, filename: KR4c0002_002-WYG.yaml, hash: 'sha256:b6b7dd35af4159e97be342adee9c31462e33b6d2ab96696bb71f8be5996cfce6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4c0002_000-WYG.markers.yaml, hash: 'sha256:33a3cc9d490b70163b3f16480c83e94c810c577de4e90e67d6d2b6722f33e7c9'}
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001-WYG.markers.yaml, hash: 'sha256:5a5ee58a4a3c0a3028f5e30106c5a7077af6a2dfb5203360b6c4d1f893c17c9d'}
+  - {seq: 2, role: markers, filename: assets/KR4c0002_002-WYG.markers.yaml, hash: 'sha256:b299df75dff5884c2f79282948b2478f1d8ea569ced7d7d6e3d243d42bb57cb7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4c0002_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 3072
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4c0002_WYG_001-2a
+    span:
+    - body
+    - 0
+    - 43
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4c0002_WYG_002-1b
+    span:
+    - body
+    - 0
+    - 1970
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:08c8358d6e4a6abec7785c1de452d4de9a18c5303f616e89e3dba4a6b934c3eb

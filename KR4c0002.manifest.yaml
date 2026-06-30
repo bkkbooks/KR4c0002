@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR4c0002/v1
+canonical_location: https://kanripo.org/bkk/KR4c0002/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 寒山詩
+  identifiers:
+    krp: KR4c0002
+  tags:
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR4c0002.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+- short: tls
+assets:
+  parts:
+  - {seq: 1, filename: KR4c0002_001.yaml, hash: 'sha256:330310b0ad080f4f62fecb270f0666bb437af5b6b1ea83194a23597ed85a7707'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001.markers.yaml, hash: 'sha256:3dddfaf289756eb584285dc8135790cad9ae69a6f7d36309a97f889262336edf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6602
+  label: ''
+  type: section
+  level: 1
+hash: sha256:d87207cc4b7166aa129e3c0263a7cd4bc824147e4ba5493f5e2694491960a1f0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

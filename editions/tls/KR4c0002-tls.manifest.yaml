@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR4c0002/tls/v1
+canonical_location: https://kanripo.org/bkk/KR4c0002/tls/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寒山詩
+  identifiers:
+    krp: KR4c0002
+  tags:
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR4c0002.xml
+  edition:
+    short: tls
+assets:
+  parts:
+  - {seq: 1, filename: KR4c0002_001-tls.yaml, hash: 'sha256:493e1caeefa2c8c1ac932f52864ea1ee2138439f1c4c2ab255cd4221f0651e18'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001-tls.markers.yaml, hash: 'sha256:e0262b5a7026435fd909a9718d06197065621955894d03332aaee4e3d7c9fbda'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6602
+  label: ''
+  type: section
+  level: 1
+hash: sha256:c479651658b48df32d0afc02cb0e4cab718d1f6caeb9eb64e31c184bad074525

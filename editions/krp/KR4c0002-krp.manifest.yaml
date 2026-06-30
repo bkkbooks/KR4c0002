@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR4c0002/krp/v1
+canonical_location: https://kanripo.org/bkk/KR4c0002/krp/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寒山子詩集
+  date: '2015-09-11 07:44:27.799918'
+  source:
+    repository: kanripo
+    path: KR4c0002
+  base_edition: SBCK
+  edition:
+    short: krp
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4c0002_000-krp.yaml, hash: 'sha256:e2fc8dafdd0aeb04a8a1599eae58b97c37b8227199678740e44200de2321c840'}
+  - {seq: 1, filename: KR4c0002_001-krp.yaml, hash: 'sha256:f92288403394abc9f592ac1c36766535d3b37b468a0fdc7e0a1ca65c8b756668'}
+  - {seq: 2, filename: KR4c0002_002-krp.yaml, hash: 'sha256:99323204031e68cb8f37f36545bb73b7c3cb20c331ec655b13db2286ff8392cc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4c0002_000-krp.markers.yaml, hash: 'sha256:b83cb5f9266d0f1f1c2c0b53f6cc7a946553fac2ea212e3f3ea6b94903f705fa'}
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001-krp.markers.yaml, hash: 'sha256:715498b11d1240a9d137c6d357e41ae6d59203296639e0e10942a8d7c86f89d1'}
+  - {seq: 2, role: markers, filename: assets/KR4c0002_002-krp.markers.yaml, hash: 'sha256:3371c5218fc1931e54329c58251b2d46ead07b791ce93cf527dc4fc2732fbb4f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4c0002_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 1022
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4c0002_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 13548
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4c0002_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 3502
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:952becd17fdd5673963bd6b9725530aff6a121e8959b8d168b9a20ccf61d5224
