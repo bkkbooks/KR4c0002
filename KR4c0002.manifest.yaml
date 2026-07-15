@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4c0002/v1
 canonical_location: https://kanripo.org/bkk/KR4c0002/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 寒山詩
   identifiers:
@@ -25,9 +25,9 @@ editions:
 - short: tls
 assets:
   parts:
-  - {seq: 1, filename: KR4c0002_001.yaml, hash: 'sha256:493e1caeefa2c8c1ac932f52864ea1ee2138439f1c4c2ab255cd4221f0651e18'}
+  - {seq: 1, filename: KR4c0002_001.yaml, hash: 'sha256:742c8cf8edd89956d8259a231659b6042d1cbc759006fa8bb814b4406659e912'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4c0002_001.markers.yaml, hash: 'sha256:8bf4b549564afe148d35a44ebe2b312c55bbeed3239d780c2b1b70b5b3dfe412'}
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001.markers.yaml, hash: 'sha256:1ed7cf0c727a5ebf918f85a93fe67be60a51b0e99bd4ce188fbb7c2cf4c43145'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,4 +39,7 @@ table_of_contents:
   label: ''
   type: section
   level: 1
-hash: sha256:6197ac869f47b1d1c18b990a6b32f01a999ae3570276bcff2e5e3d45e9cd5b1f
+hash: sha256:552184d637622ea9a99d2cba9bed9cbac7e49728457fc3cc1d8b8f1c249fee00
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
