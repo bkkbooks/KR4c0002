@@ -1443,6 +1443,7 @@ markers:
   - {type: punctuation, offset: 2929, content: '4', id: KR4c0002_tls_001-bkkpn632}
   - {type: punctuation, offset: 2929, content: '7', id: KR4c0002_tls_001-bkkpn633}
   - {type: punctuation, offset: 2929, content: (, id: KR4c0002_tls_001-bkkpn634}
+  - {type: 'voice:problem', offset: 2929, length: 0, id: KR4c0002_tls_001-bkkvprob1, source: parens, bucket: body, code: unmatched-open, message: unmatched '(' at offset 2929}
   - {type: punctuation, offset: 2930, content: ＋, id: KR4c0002_tls_001-bkkpn635}
   - {type: punctuation, offset: 2931, content: ）, id: KR4c0002_tls_001-bkkpn636}
   - {type: punctuation, offset: 2933, content: 。, id: KR4c0002_tls_001-bkkpn637}
@@ -3190,4 +3191,4 @@ markers:
   - {type: punctuation, offset: 6602, content: 。, id: KR4c0002_tls_001-bkkpn1384}
   - {type: xml-element, offset: 6602, content: '', id: KR4c0002_tls_001-bkkxmlele328, name: p, role: close, attrs: {source: ''}}
   back: []
-hash: sha256:e0262b5a7026435fd909a9718d06197065621955894d03332aaee4e3d7c9fbda
+hash: sha256:9fdd74fa21597fe8a0f37aef0ec6a0ef72e1077415f3f0fb3b999abeaeed8389

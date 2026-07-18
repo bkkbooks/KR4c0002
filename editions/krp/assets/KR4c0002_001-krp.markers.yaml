@@ -652,6 +652,7 @@ markers:
       ', id: KR4c0002_krp_001-bkkkrnewl142}
   - {type: line-break, offset: 1735, content: '', id: KR4c0002_SBCK_001-6b10}
   - {type: punctuation, offset: 1739, content: (, id: KR4c0002_krp_001-bkkpn1}
+  - {type: voice, offset: 1739, length: 8, name: note, id: n1}
   - {type: punctuation, offset: 1743, content: /, id: KR4c0002_krp_001-bkkpn2}
   - {type: punctuation, offset: 1747, content: ), id: KR4c0002_krp_001-bkkpn3}
   - {type: 'kr:newline', offset: 1747, content: '
@@ -859,6 +860,7 @@ markers:
       ', id: KR4c0002_krp_001-bkkkrnewl189}
   - {type: line-break, offset: 2305, content: '', id: KR4c0002_SBCK_001-8b09}
   - {type: punctuation, offset: 2316, content: (, id: KR4c0002_krp_001-bkkpn4}
+  - {type: voice, offset: 2316, length: 8, name: note, id: n2}
   - {type: punctuation, offset: 2320, content: /, id: KR4c0002_krp_001-bkkpn5}
   - {type: punctuation, offset: 2324, content: ), id: KR4c0002_krp_001-bkkpn6}
   - {type: 'kr:newline', offset: 2328, content: '
@@ -960,6 +962,7 @@ markers:
   - {type: line-break, offset: 2575, content: '', id: KR4c0002_SBCK_001-9b07}
   - {type: variant, offset: 2579, length: 1, content: 船, SBCK: 􅂳}
   - {type: punctuation, offset: 2585, content: (, id: KR4c0002_krp_001-bkkpn7}
+  - {type: voice, offset: 2585, length: 21, name: note, id: n3}
   - {type: punctuation, offset: 2595, content: /, id: KR4c0002_krp_001-bkkpn8}
   - {type: punctuation, offset: 2605, content: ), id: KR4c0002_krp_001-bkkpn9}
   - {type: 'kr:newline', offset: 2605, content: '
@@ -1088,6 +1091,7 @@ markers:
   - {type: line-break, offset: 2916, content: '', id: KR4c0002_SBCK_001-10b09}
   - {type: variant, offset: 2923, length: 1, content: 懶, SBCK: 􅂴}
   - {type: punctuation, offset: 2933, content: (, id: KR4c0002_krp_001-bkkpn12}
+  - {type: voice, offset: 2933, length: 20, name: note, id: n4}
   - {type: punctuation, offset: 2934, content: /, id: KR4c0002_krp_001-bkkpn13}
   - {type: punctuation, offset: 2935, content: ), id: KR4c0002_krp_001-bkkpn14}
   - {type: 'kr:newline', offset: 2935, content: '
@@ -1662,6 +1666,7 @@ markers:
   - {type: line-break, offset: 4484, content: '', id: KR4c0002_SBCK_001-16a02}
   - {type: variant, offset: 4486, length: 101, content: 氃氋上徒紅切下名孔切少小帶經鋤本將兄共居縁遭他輩責剰𬒳自妻踈拋絶紅塵境常遊好閱書誰能借斗水活取轍中魚變化計無窮生死竟不止三途鳥雀身五嶽龍魚已丗濁作䍲羺上女奚切下奴溝切胡羊也時清爲騄駬前迴是富兒今度成貧士, WYG: 懂懵}
   - {type: punctuation, offset: 4488, content: (, id: KR4c0002_krp_001-bkkpn18}
+  - {type: voice, offset: 4488, length: 8, name: note, id: n5}
   - {type: punctuation, offset: 4492, content: /, id: KR4c0002_krp_001-bkkpn19}
   - {type: punctuation, offset: 4496, content: ), id: KR4c0002_krp_001-bkkpn20}
   - {type: 'kr:newline', offset: 4496, content: '
@@ -1686,6 +1691,7 @@ markers:
       ', id: KR4c0002_krp_001-bkkkrnewl367}
   - {type: line-break, offset: 4554, content: '', id: KR4c0002_SBCK_001-16a07}
   - {type: punctuation, offset: 4561, content: (, id: KR4c0002_krp_001-bkkpn21}
+  - {type: voice, offset: 4561, length: 11, name: note, id: n6}
   - {type: punctuation, offset: 4567, content: /, id: KR4c0002_krp_001-bkkpn22}
   - {type: punctuation, offset: 4572, content: ), id: KR4c0002_krp_001-bkkpn23}
   - {type: 'kr:newline', offset: 4578, content: '
@@ -1736,6 +1742,7 @@ markers:
       ', id: KR4c0002_krp_001-bkkkrnewl377}
   - {type: line-break, offset: 4685, content: '', id: KR4c0002_SBCK_001-16b05}
   - {type: punctuation, offset: 4697, content: (, id: KR4c0002_krp_001-bkkpn24}
+  - {type: voice, offset: 4697, length: 8, name: note, id: n7}
   - {type: punctuation, offset: 4701, content: /, id: KR4c0002_krp_001-bkkpn25}
   - {type: punctuation, offset: 4705, content: ), id: KR4c0002_krp_001-bkkpn26}
   - {type: 'kr:newline', offset: 4708, content: '
@@ -3952,6 +3959,7 @@ markers:
       ', id: KR4c0002_krp_001-bkkkrnewl850}
   - {type: line-break, offset: 10761, content: '', id: KR4c0002_SBCK_001-36a10}
   - {type: punctuation, offset: 10776, content: (, id: KR4c0002_krp_001-bkkpn27}
+  - {type: voice, offset: 10776, length: 4, name: note, id: n8}
   - {type: punctuation, offset: 10778, content: /, id: KR4c0002_krp_001-bkkpn28}
   - {type: punctuation, offset: 10780, content: ), id: KR4c0002_krp_001-bkkpn29}
   - {type: 'kr:newline', offset: 10782, content: '
@@ -4894,6 +4902,7 @@ markers:
   - {type: line-break, offset: 13522, content: '', id: KR4c0002_SBCK_001-45a11}
   - {type: variant, offset: 13523, length: 25, content: 徧巳上詩除拾遺二首老僧相傳其外切依古印本排比次第耳, WYG: 身如雲水悠悠任去來逍遙絶無鬧忘機隆佛道}
   - {type: punctuation, offset: 13524, content: (, id: KR4c0002_krp_001-bkkpn30}
+  - {type: voice, offset: 13524, length: 24, name: note, id: n9}
   - {type: punctuation, offset: 13536, content: /, id: KR4c0002_krp_001-bkkpn31}
   - {type: punctuation, offset: 13548, content: ), id: KR4c0002_krp_001-bkkpn32}
   - {type: 'kr:newline', offset: 13548, content: '
@@ -4904,4 +4913,4 @@ markers:
 
       ', id: KR4c0002_krp_001-bkkkrnewl1069}
   back: []
-hash: sha256:715498b11d1240a9d137c6d357e41ae6d59203296639e0e10942a8d7c86f89d1
+hash: sha256:78cd119a030bb01c85f8cf46bc07ea8cb1e05a09468609c481ac2ff854592f40

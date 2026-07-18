@@ -22,8 +22,8 @@ assets:
   - {seq: 2, filename: KR4c0002_002-krp.yaml, hash: 'sha256:99323204031e68cb8f37f36545bb73b7c3cb20c331ec655b13db2286ff8392cc'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR4c0002_000-krp.markers.yaml, hash: 'sha256:b83cb5f9266d0f1f1c2c0b53f6cc7a946553fac2ea212e3f3ea6b94903f705fa'}
-  - {seq: 1, role: markers, filename: assets/KR4c0002_001-krp.markers.yaml, hash: 'sha256:715498b11d1240a9d137c6d357e41ae6d59203296639e0e10942a8d7c86f89d1'}
-  - {seq: 2, role: markers, filename: assets/KR4c0002_002-krp.markers.yaml, hash: 'sha256:3371c5218fc1931e54329c58251b2d46ead07b791ce93cf527dc4fc2732fbb4f'}
+  - {seq: 1, role: markers, filename: assets/KR4c0002_001-krp.markers.yaml, hash: 'sha256:78cd119a030bb01c85f8cf46bc07ea8cb1e05a09468609c481ac2ff854592f40'}
+  - {seq: 2, role: markers, filename: assets/KR4c0002_002-krp.markers.yaml, hash: 'sha256:bc6e39ce07994a376621a5ddfa93515f3d452ff945fd4c2cedc9cb055475e50e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -55,4 +55,4 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:952becd17fdd5673963bd6b9725530aff6a121e8959b8d168b9a20ccf61d5224
+hash: sha256:5470aad4baf9f2529ec7e813787b8f56d45d3a5d69ca8d811d57c8fc39a971c1
